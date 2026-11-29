@@ -1,4 +1,5 @@
-// Entrar ou criar conta. A senha vai para a API por HTTPS e só ela confere o hash;
+// Entrar ou criar conta (conta única: a mesma do Questões, do Listas e do Fatura). A senha vai
+// para a contas-api por HTTPS e só ela confere o hash;
 // o aparelho recebe de volta apenas o token.
 import { useRef, useState } from "react";
 import { Text, View } from "react-native";
@@ -138,7 +139,8 @@ export default function TelaLogin() {
         <Icone nome="logo" cor={cores.destaque} tamanho={40} />
         <Text style={[e.textoSuave, { flex: 1 }]}>
           Crie e gerencie <Text style={e.negrito}>listas de propósito geral</Text>: compras, tarefas, desejos,
-          lembretes e muito mais. Tudo em um só lugar, de forma prática e acessível.
+          lembretes e muito mais. Tudo em um só lugar, de forma prática e acessível. A conta é a mesma do
+          Questões e do Fatura.
         </Text>
       </View>
     </Pagina>
